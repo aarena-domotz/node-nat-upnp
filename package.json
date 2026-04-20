@@ -1,6 +1,6 @@
 {
   "name": "domotz-nat-upnp",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "main": "lib/nat-upnp",
   "author": "Fedor Indutny <fedor@indutny.com>",
   "homepage": "https://github.com/indutny/node-nat-upnp",
@@ -17,7 +17,6 @@
   },
   "dependencies": {
     "async": "^2.6.4",
-    "ip": "1.1.5",
     "request": "^2.88.2",
     "xml2js": "^0.6.2"
   }
